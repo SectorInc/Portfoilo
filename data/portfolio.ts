@@ -12,7 +12,7 @@ export const profile = {
   name: "Somto Emmanuel Chinedu",
   shortName: "Somto",
   initials: "SC",
-  title: "Backend Engineer (entry-level) | Python, FastAPI, SQL",
+  title: "Backend Engineer | Python, FastAPI, SQL",
   location: "Abuja, Nigeria",
   email: "chinedusomto8@gmail.com",
   github: "https://github.com/SectorInc",
