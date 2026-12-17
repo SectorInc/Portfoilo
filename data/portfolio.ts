@@ -6,7 +6,7 @@
 //                                     {Label}               → bold (no link)
 // ---------------------------------------------------------------------------
 
-export const SITE_URL = "https://portfoilo-eosin-six.vercel.app";
+export const SITE_URL = "https://somto-chinedu.vercel.app";
 
 export const profile = {
   name: "Somto Emmanuel Chinedu",
