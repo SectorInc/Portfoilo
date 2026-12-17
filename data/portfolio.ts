@@ -24,7 +24,7 @@ export const profile = {
   bookingUrl: null as string | null,
   bio: [
     "I'm a backend engineer at heart — a Computer Science graduate from Landmark University (2024) who builds with Python, FastAPI and SQL, and I care about services that are reliable, secure and genuinely data-driven. I like the parts of the work that don't show off: input validation, rate limits, clean schemas, and tests that actually cover the edge cases.",
-    "My path into backend ran through IT support and document management, where I spent my days on networking, access control, data integrity and root-cause troubleshooting — a systems foundation that still shapes how I think about software. These days I work as a software tester at {Alibaba Max} and build backend projects like {Docshift|https://docshift-ztn8.onrender.com}, a full-stack document conversion service. I'm looking for an entry-level backend role where I can keep building things people can rely on.",
+    "My path into backend ran through IT support and document management, where I spent my days on networking, access control, data integrity and root-cause troubleshooting — a systems foundation that still shapes how I think about software. These days I work as a software tester at {Arribamax Ltd} and build backend projects like {Docshift|https://docshift-ztn8.onrender.com}, a full-stack document conversion service. I'm looking for an entry-level backend role where I can keep building things people can rely on.",
   ],
 };
 
@@ -208,7 +208,7 @@ export type Experience = {
 
 export const experience: Experience[] = [
   {
-    company: "Alibaba Max",
+    company: "Arribamax Ltd",
     role: "Software Tester",
     period: "Oct 2026 – Present",
     type: "Full-time",
