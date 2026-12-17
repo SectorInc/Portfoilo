@@ -1,0 +1,164 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ---------- Design tokens (light) ---------- */
+:root {
+  color-scheme: light;
+  --canvas: #f7f4ee;
+  --surface: #fffdf9;
+  --elevated: #efeae1;
+  --ink: #1c1916;
+  --soft: #3c3731;
+  --muted: #6f6860;
+  --faint: #a39b90;
+  --line: rgba(28, 25, 22, 0.1);
+  --line-strong: rgba(28, 25, 22, 0.18);
+  --accent: #1f1b16;
+  --accent-fg: #f7f1e6;
+  --chip: rgba(28, 25, 22, 0.06);
+  --glow: rgba(31, 27, 22, 0.06);
+}
+
+/* ---------- Design tokens (dark — matches the reference) ---------- */
+.dark {
+  color-scheme: dark;
+  --canvas: #151311;
+  --surface: #221f1b;
+  --elevated: #1c1916;
+  --ink: #f1ece3;
+  --soft: #d3cdc3;
+  --muted: #9b948a;
+  --faint: #6d665e;
+  --line: rgba(241, 236, 227, 0.09);
+  --line-strong: rgba(241, 236, 227, 0.17);
+  --accent: #e9dcc4;
+  --accent-fg: #1b1713;
+  --chip: rgba(241, 236, 227, 0.06);
+  --glow: rgba(233, 220, 196, 0.07);
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-elevated: var(--elevated);
+  --color-ink: var(--ink);
+  --color-soft: var(--soft);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-accent: var(--accent);
+  --color-accent-fg: var(--accent-fg);
+  --color-chip: var(--chip);
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  text-rendering: optimizeLegibility;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Smooth cross-fade while toggling theme */
+html.theme-transition *,
+html.theme-transition *::before,
+html.theme-transition *::after {
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease,
+    fill 0.3s ease, stroke 0.3s ease, opacity 0.3s ease, box-shadow 0.3s ease !important;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--accent-fg);
+}
+
+:where(a, button, [tabindex]):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 8px;
+}
+
+/* Skip link */
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 50%;
+  z-index: 100;
+  transform: translate(-50%, -200%);
+  border-radius: 9999px;
+  background: var(--accent);
+  color: var(--accent-fg);
+  padding: 0.5rem 1rem;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  transition: transform 0.2s ease;
+}
+.skip-link:focus {
+  transform: translate(-50%, 0);
+}
+
+/* Subtle page-level grain for the warm editorial feel */
+.page-glow {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(60rem 32rem at 50% -8rem, var(--glow), transparent 70%);
+}
+
+/* Footer dot field — twinkling particle grid over the skyline */
+.dot-field {
+  background-image: radial-gradient(circle, rgba(244, 234, 214, 0.62) 1.3px, transparent 1.7px);
+  background-size: 20px 20px;
+  background-position: center;
+  -webkit-mask-image: linear-gradient(to top, rgba(0, 0, 0, 0.95) 20%, rgba(0, 0, 0, 0.4) 72%, transparent 100%);
+  mask-image: linear-gradient(to top, rgba(0, 0, 0, 0.95) 20%, rgba(0, 0, 0, 0.4) 72%, transparent 100%);
+  animation: dot-shimmer 7s ease-in-out infinite alternate;
+}
+
+@keyframes dot-shimmer {
+  from {
+    opacity: 0.5;
+  }
+  to {
+    opacity: 0.95;
+  }
+}
+
+/* Thin scrollbar that matches the palette */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--line-strong) transparent;
+}
+
+@media print {
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .dot-field {
+    animation: none;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
