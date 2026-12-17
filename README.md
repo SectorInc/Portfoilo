@@ -93,7 +93,7 @@ Everything — profile, bio, projects, experience, skills, education — is in [
 | Project links | `projects[].links` | Docshift has live + GitHub; HandyApp and Contacts Book have GitHub; SharePoint Registry Digitization has none. Add a `demo` / `github` URL if one exists. |
 | Booking link | `profile.bookingUrl` | `null` → "Book a call" is hidden. Set a URL (e.g. Cal.com / Calendly) to show it. |
 | Alibaba Max details | `experience[0]` | Location is intentionally omitted and bullets are a plain-language summary of the responsibilities you described (regression testing, test cases, defect tracking). Add location / refine wording as needed. |
-| Resume | `public/files/Somto_Chinedu_Resume.pdf` | Currently the uploaded CV. Note: the CV does not yet mention the Alibaba Max role — re-export and replace this file if you want the downloadable version to match. |
+| Resume | `public/files/Somto_Chinedu_Resume.pdf` | Updated build: adds the Personal Portfolio Website project and drops LinkedIn; it does not yet list the Alibaba Max role — replace the file if you add it. |
 
 ## Run locally
 
