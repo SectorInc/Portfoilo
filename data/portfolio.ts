@@ -6,8 +6,7 @@
 //                                     {Label}               → bold (no link)
 // ---------------------------------------------------------------------------
 
-// TODO: replace with your real domain once deployed (e.g. https://somto.vercel.app)
-export const SITE_URL = "https://portfoilo-eosin-six.vercel.app/";
+export const SITE_URL = "https://portfoilo-eosin-six.vercel.app";
 
 export const profile = {
   name: "Somto Emmanuel Chinedu",
