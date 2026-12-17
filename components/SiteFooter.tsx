@@ -35,9 +35,6 @@ export function SiteFooter() {
               <a href={profile.github} target="_blank" rel="noopener noreferrer" className={linkCls}>
                 GitHub
               </a>
-              <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" className={linkCls}>
-                LinkedIn
-              </a>
               <a href={`mailto:${profile.email}`} className={linkCls}>
                 Email
               </a>

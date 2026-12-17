@@ -6,7 +6,7 @@ Built with **Next.js (App Router) · TypeScript · Tailwind CSS v4 · Framer Mot
 
 ## Features
 
-- **Home** (`/`): sticky top bar (monogram, Projects nav, GitHub / LinkedIn / Email, Resume download, theme toggle) → hero with photo, name, title, two-paragraph bio linking to the live **Docshift** demo → "Send a mail" / "Download resume" buttons ("Book a call" appears automatically once `bookingUrl` is set) → featured projects **deck carousel** (drag or swipe the front card, tap a side card, arrow buttons, dots) → experience **vertical timeline** accordion (newest first, current role badged) → compact grouped skills → education & certifications → skyline footer.
+- **Home** (`/`): sticky top bar (monogram, Projects nav, GitHub / Email, Resume download, theme toggle) → hero with photo, name, title, two-paragraph bio linking to the live **Docshift** demo → "Send a mail" / "Download resume" buttons ("Book a call" appears automatically once `bookingUrl` is set) → featured projects **deck carousel** (drag or swipe the front card, tap a side card, arrow buttons, dots) → experience **vertical timeline** accordion (newest first, current role badged) → compact grouped skills → education & certifications → skyline footer.
 - **Projects index** (`/projects`): two-column grid of all projects with cover, tagline, summary and tech chips.
 - **Project detail** (`/projects/[slug]`): overview, key features, tech stack, my role, screenshots, Live demo / GitHub links, and a "Next project" link. Statically generated per project.
 - **Light / dark mode**: `.dark` class on `<html>`, default dark, persisted in `localStorage` via an inline `<head>` script (no flash of wrong theme).

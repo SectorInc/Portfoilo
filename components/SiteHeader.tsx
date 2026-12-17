@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { profile } from "@/data/portfolio";
-import { DownloadIcon, GitHubIcon, LinkedInIcon, MailIcon } from "./icons";
+import { DownloadIcon, GitHubIcon, MailIcon } from "./icons";
 import { ThemeToggle } from "./ThemeToggle";
 
 const iconBtn =
@@ -47,16 +47,6 @@ export function SiteHeader() {
             className={iconBtn}
           >
             <GitHubIcon className="size-4" />
-          </a>
-          <a
-            href={profile.linkedin}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="LinkedIn profile"
-            title="LinkedIn"
-            className={iconBtn}
-          >
-            <LinkedInIcon className="size-[15px]" />
           </a>
           <a href={`mailto:${profile.email}`} aria-label="Send an email" title="Email" className={iconBtn}>
             <MailIcon className="size-[17px]" />
