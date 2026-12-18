@@ -7,12 +7,12 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 
 const description =
-  "Somto Emmanuel Chinedu is a backend engineer from Abuja, Nigeria, building reliable, secure services with Python, FastAPI and SQL. Explore projects, experience and get in touch.";
+  "Somto Emmanuel Chinedu is a backend developer from Abuja, Nigeria, building reliable, secure services with Python, FastAPI and SQL. Explore projects, experience and get in touch.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Somto Emmanuel Chinedu — Backend Engineer",
+    default: "Somto Emmanuel Chinedu — Backend Developer",
     template: "%s — Somto Emmanuel Chinedu",
   },
   description,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   creator: profile.name,
   keywords: [
     "Somto Emmanuel Chinedu",
-    "Backend Engineer",
+    "Backend Developer",
     "Python",
     "FastAPI",
     "SQL",
@@ -35,22 +35,22 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "/",
     siteName: profile.name,
-    title: "Somto Emmanuel Chinedu — Backend Engineer",
+    title: "Somto Emmanuel Chinedu — Backend Developer",
     description,
     images: [
       {
         url: "/og.png",
         width: 1200,
         height: 630,
-        alt: "Somto Emmanuel Chinedu — Backend Engineer · Python, FastAPI, SQL",
+        alt: "Somto Emmanuel Chinedu — Backend Developer · Python, FastAPI, SQL",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Somto Emmanuel Chinedu — Backend Engineer",
+    title: "Somto Emmanuel Chinedu — Backend Developer",
     description,
-    images: [{ url: "/og.png", alt: "Somto Emmanuel Chinedu — Backend Engineer" }],
+    images: [{ url: "/og.png", alt: "Somto Emmanuel Chinedu — Backend Developer" }],
   },
   robots: { index: true, follow: true },
 };

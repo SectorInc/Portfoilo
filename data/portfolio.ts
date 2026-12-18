@@ -12,7 +12,7 @@ export const profile = {
   name: "Somto Emmanuel Chinedu",
   shortName: "Somto",
   initials: "SC",
-  title: "Backend Engineer | Python, FastAPI, SQL",
+  title: "Backend Developer | Python, FastAPI, SQL",
   location: "Abuja, Nigeria",
   email: "chinedusomto8@gmail.com",
   github: "https://github.com/SectorInc",
@@ -22,7 +22,7 @@ export const profile = {
   // Set a Cal.com / Calendly link here to show a "Book a call" button next to "Send a mail".
   bookingUrl: null as string | null,
   bio: [
-    "I'm a backend engineer at heart — I build with Python, FastAPI and SQL, and I care about services that are reliable, secure and genuinely data-driven. I like the parts of the work that don't show off: input validation, rate limits, clean schemas, and tests that actually cover the edge cases.",
+    "I'm a backend developer at heart — I build with Python, FastAPI and SQL, and I care about services that are reliable, secure and genuinely data-driven. I like the parts of the work that don't show off: input validation, rate limits, clean schemas, and tests that actually cover the edge cases.",
     "My path into backend ran through IT support and document management, where I spent my days on networking, access control, data integrity and root-cause troubleshooting — a systems foundation that still shapes how I think about software. These days I work as a software tester at {Arribamax Ltd} and build backend projects like {Docshift|https://docshift-ztn8.onrender.com}, a full-stack document conversion service. I'm looking for an entry-level backend role where I can keep building things people can rely on.",
   ],
 };

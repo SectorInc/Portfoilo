@@ -1,6 +1,6 @@
 # Somto Emmanuel Chinedu — Portfolio
 
-Personal portfolio site for **Somto Emmanuel Chinedu**, Backend Engineer | Python, FastAPI, SQL.
+Personal portfolio site for **Somto Emmanuel Chinedu**, Backend Developer | Python, FastAPI, SQL.
 
 Built with **Next.js (App Router) · TypeScript · Tailwind CSS v4 · Framer Motion**, typeset in Geist, and ready to deploy on **Vercel**. Design direction: minimal, narrow single-column layout, generous whitespace, warm "paper/ink" light theme + charcoal "ink" dark theme (dark is the default), subtle scroll reveals and hover states.
 
