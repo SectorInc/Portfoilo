@@ -63,7 +63,7 @@ Built with **Next.js (App Router) · TypeScript · Tailwind CSS v4 · Framer Mot
 │   │   └── contacts.webp           # Cover: Contacts Book
 │   ├── footer.webp                 # Footer backdrop (night amber skyline)
 │   ├── og.png                      # 1200×630 Open Graph / Twitter image
-│   └── photo-portrait.webp         # Hero avatar (black-and-white portrait)
+│   └── photo-car.webp              # Hero avatar (sepia photo with car and tree)
 ├── next.config.ts
 ├── postcss.config.mjs
 ├── tsconfig.json
