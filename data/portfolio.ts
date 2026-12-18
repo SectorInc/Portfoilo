@@ -17,8 +17,8 @@ export const profile = {
   email: "chinedusomto8@gmail.com",
   github: "https://github.com/SectorInc",
   resumeUrl: "/files/Somto_Chinedu_Resume.pdf",
-  photo: "/photo-bw.webp",
-  photoAlt: "Black-and-white photo of Somto Emmanuel Chinedu in a cap, seen from behind beside a car under a tree and streetlight",
+  photo: "/photo-portrait.webp",
+  photoAlt: "Black-and-white portrait of Somto Emmanuel Chinedu in a white cap and white graphic t-shirt",
   // Set a Cal.com / Calendly link here to show a "Book a call" button next to "Send a mail".
   bookingUrl: null as string | null,
   bio: [
