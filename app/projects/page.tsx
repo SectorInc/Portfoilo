@@ -8,12 +8,12 @@ import { Reveal } from "@/components/Reveal";
 export const metadata: Metadata = {
   title: "Projects",
   description:
-    "Backend, web and data-migration projects by Somto Emmanuel Chinedu — Docshift, HandyApp, Contacts Book and SharePoint registry digitization.",
+    "Backend and web projects by Somto Emmanuel Chinedu — Docshift, HandyApp and Contacts Book.",
   alternates: { canonical: "/projects" },
   openGraph: {
     title: "Projects — Somto Emmanuel Chinedu",
     description:
-      "Backend, web and data-migration projects by Somto Emmanuel Chinedu — Docshift, HandyApp, Contacts Book and SharePoint registry digitization.",
+      "Backend and web projects by Somto Emmanuel Chinedu — Docshift, HandyApp and Contacts Book.",
     url: "/projects",
   },
 };
@@ -34,7 +34,7 @@ export default function ProjectsPage() {
           <h1 className="text-2xl font-semibold tracking-[-0.02em]">Projects</h1>
           <p className="max-w-[34rem] text-[15px] leading-relaxed text-muted">
             A closer look at what I&apos;ve designed, built and shipped — from a full-stack document
-            conversion service to a console contact manager and a SharePoint data migration.
+            conversion service to a multi-page marketplace platform and a console contact manager.
           </p>
         </header>
       </Reveal>

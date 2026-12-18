@@ -59,12 +59,12 @@ Built with **Next.js (App Router) · TypeScript · Tailwind CSS v4 · Framer Mot
 │   ├── files/Somto_Chinedu_Resume.pdf   # Resume served by "Download resume"
 │   ├── projects/
 │   │   ├── docshift.webp           # Cover: Docshift
+│   │   ├── docshift-app.webp       # Real screenshot: Docshift UI
 │   │   ├── handyapp.webp           # Cover: HandyApp
-│   │   ├── contacts.webp           # Cover: Contacts Book
-│   │   └── registry.webp           # Cover: SharePoint Registry Digitization
+│   │   └── contacts.webp           # Cover: Contacts Book
 │   ├── footer.webp                 # Footer backdrop (night amber skyline)
 │   ├── og.png                      # 1200×630 Open Graph / Twitter image
-│   └── photo.webp                  # ⚠ PLACEHOLDER avatar (monogram) — replace with your photo
+│   └── photo.webp                  # Portrait avatar (real photo)
 ├── next.config.ts
 ├── postcss.config.mjs
 ├── tsconfig.json
@@ -76,24 +76,25 @@ Built with **Next.js (App Router) · TypeScript · Tailwind CSS v4 · Framer Mot
 
 Everything — profile, bio, projects, experience, skills, education — is in [`data/portfolio.ts`](data/portfolio.ts). No component edits are needed for normal updates.
 
-- **Bio markup**: inside `profile.bio`, write `{Docshift|https://docshift-ztn8.onrender.com}` for a link and `{Alibaba Max}` for bold text.
+- **Bio markup**: inside `profile.bio`, write `{Docshift|https://docshift-ztn8.onrender.com}` for a link and `{Arribamax Ltd}` for bold text.
+- **Skills**: groups with `core: true` (Backend, Databases) render emphasized; the rest render muted.
 - **Featured projects**: the home carousel shows projects with `featured: true`, in array order (first = Docshift).
 - **Adding a project**: add an entry to `projects` (unique `slug`), drop its cover into `public/projects/`, and its detail page is generated automatically at build time.
 - **Experience**: entries are listed newest-first in `experience`; set `current: true` on the active role to show the "Current" badge.
 - **Booking link**: set `profile.bookingUrl` to a URL and a "Book a call" button appears next to the other hero buttons.
 - **Page title / social cards**: edit `metadata` in `app/layout.tsx` and replace `public/og.png` if you change branding.
 
-## Placeholders to replace
+## Optional follow-ups
 
-| Placeholder | Where | Action |
+| Item | Where | Status / action |
 | --- | --- | --- |
-| Profile photo | `public/photo.webp` | Currently a dark "SC" monogram generated to match the theme. Replace with a square photo of you (same filename, or update `profile.photo`). 640×640 or larger works well. |
-| Site URL | `SITE_URL` in `data/portfolio.ts` | Set to your real production domain (used for canonical + Open Graph URLs). |
-| Project screenshots | `screenshots` arrays in `data/portfolio.ts` | Each project currently shows its generated cover as the only screenshot. Add real app screenshots to `public/projects/` and list them in `screenshots` (with `alt` text). |
-| Project links | `projects[].links` | Docshift has live + GitHub; HandyApp and Contacts Book have GitHub; SharePoint Registry Digitization has none. Add a `demo` / `github` URL if one exists. |
+| Site URL | `SITE_URL` in `data/portfolio.ts` | Set to `https://somto-chinedu.vercel.app` — update again if you add a custom domain. |
+| Project screenshots | `screenshots` arrays in `data/portfolio.ts` | Docshift has a real UI screenshot (`docshift-app.webp`). HandyApp and Contacts Book have none — add screenshots when available; the section hides itself when empty. |
+| Project links | `projects[].links` | Docshift has live + GitHub; HandyApp and Contacts Book have GitHub. Add a live demo URL if one exists. |
 | Booking link | `profile.bookingUrl` | `null` → "Book a call" is hidden. Set a URL (e.g. Cal.com / Calendly) to show it. |
-| Alibaba Max details | `experience[0]` | Location is intentionally omitted and bullets are a plain-language summary of the responsibilities you described (regression testing, test cases, defect tracking). Add location / refine wording as needed. |
-| Resume | `public/files/Somto_Chinedu_Resume.pdf` | Updated build: adds the Personal Portfolio Website project and drops LinkedIn; it does not yet list the Alibaba Max role — replace the file if you add it. |
+| Arribamax details | `experience[0]` in `data/portfolio.ts` and `public/files/Somto_Chinedu_Resume.pdf` | Location is omitted and bullets are generic (regression testing, test cases, defect tracking). Add tools (Jira, Postman, etc.), metrics and location when available. |
+| Resume | `public/files/Somto_Chinedu_Resume.pdf` | Updated build: adds the Personal Portfolio Website project and the Arribamax Ltd role, removes LinkedIn and filler bullets, consolidates skills. A copy is also at `C:\Users\user\Documents\Somto's cvs\Somto_Chinedu_Resume_Updated.pdf`. |
+| Core gap | – | No database-backed project yet (FastAPI + PostgreSQL/SQLAlchemy + JWT auth + CI). This is the highest-impact next addition. |
 
 ## Run locally
 

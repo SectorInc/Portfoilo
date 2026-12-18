@@ -156,27 +156,29 @@ export default async function ProjectPage({ params }: Props) {
           </section>
         </Reveal>
 
-        <Reveal>
-          <section className="space-y-4">
-            <h2 className="text-lg font-semibold tracking-[-0.01em]">Screenshots</h2>
-            <div className="space-y-5">
-              {project.screenshots.map((shot) => (
-                <figure
-                  key={shot.src}
-                  className="relative aspect-[16/10] overflow-hidden rounded-2xl border border-line bg-elevated"
-                >
-                  <Image
-                    src={shot.src}
-                    alt={shot.alt}
-                    fill
-                    sizes="(max-width: 768px) 92vw, 640px"
-                    className="object-cover"
-                  />
-                </figure>
-              ))}
-            </div>
-          </section>
-        </Reveal>
+        {project.screenshots.length > 0 && (
+          <Reveal>
+            <section className="space-y-4">
+              <h2 className="text-lg font-semibold tracking-[-0.01em]">Screenshots</h2>
+              <div className="space-y-5">
+                {project.screenshots.map((shot) => (
+                  <figure
+                    key={shot.src}
+                    className="relative aspect-[16/10] overflow-hidden rounded-2xl border border-line bg-elevated"
+                  >
+                    <Image
+                      src={shot.src}
+                      alt={shot.alt}
+                      fill
+                      sizes="(max-width: 768px) 92vw, 640px"
+                      className="object-cover"
+                    />
+                  </figure>
+                ))}
+              </div>
+            </section>
+          </Reveal>
+        )}
       </div>
 
       {(project.links.live || project.links.github) && (

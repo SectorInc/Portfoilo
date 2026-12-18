@@ -17,12 +17,12 @@ export const profile = {
   email: "chinedusomto8@gmail.com",
   github: "https://github.com/SectorInc",
   resumeUrl: "/files/Somto_Chinedu_Resume.pdf",
-  photo: "/photo.webp", // TODO: replace /public/photo.webp with your real photo
-  photoAlt: "Portrait of Somto Emmanuel Chinedu",
+  photo: "/photo.webp",
+  photoAlt: "Somto Emmanuel Chinedu leaning against a red car under a tree",
   // Set a Cal.com / Calendly link here to show a "Book a call" button next to "Send a mail".
   bookingUrl: null as string | null,
   bio: [
-    "I'm a backend engineer at heart — a Computer Science graduate from Landmark University (2024) who builds with Python, FastAPI and SQL, and I care about services that are reliable, secure and genuinely data-driven. I like the parts of the work that don't show off: input validation, rate limits, clean schemas, and tests that actually cover the edge cases.",
+    "I'm a backend engineer at heart — I build with Python, FastAPI and SQL, and I care about services that are reliable, secure and genuinely data-driven. I like the parts of the work that don't show off: input validation, rate limits, clean schemas, and tests that actually cover the edge cases.",
     "My path into backend ran through IT support and document management, where I spent my days on networking, access control, data integrity and root-cause troubleshooting — a systems foundation that still shapes how I think about software. These days I work as a software tester at {Arribamax Ltd} and build backend projects like {Docshift|https://docshift-ztn8.onrender.com}, a full-stack document conversion service. I'm looking for an entry-level backend role where I can keep building things people can rely on.",
   ],
 };
@@ -73,7 +73,7 @@ export const projects: Project[] = [
     ],
     overview: [
       "Docshift is a full-stack web application with a Python FastAPI backend and a JavaScript frontend that turns a handful of everyday document chores into one reliable toolkit: images to PDF, PDF to Word, Word to PDF, PDF compression, and merging up to 20 PDFs at once.",
-      "It was built with real-world constraints in mind — many people converting files at the same time, hostile input, and damaged or password-protected files — so conversion logic is kept separate from the web routes, limits are configurable through environment variables, and the whole app ships as a Docker container deployed on Render.",
+      "It was built with real-world constraints in mind — many people converting files at the same time, hostile input, and damaged or password-protected files — so conversion logic is kept separate from the web routes, limits are configurable through environment variables, and the whole app ships as a Docker container deployed on Render. The live demo runs on Render's free tier, so the first visit can take up to about 30 seconds to wake the server.",
     ],
     features: [
       "Full-stack app with a FastAPI backend and JavaScript frontend: images to PDF, PDF to Word, Word to PDF, PDF compression, and merging up to 20 PDFs.",
@@ -85,8 +85,8 @@ export const projects: Project[] = [
     ],
     screenshots: [
       {
-        src: "/projects/docshift.webp",
-        alt: "Docshift cover illustration — paper sheets transforming into a scroll",
+        src: "/projects/docshift-app.webp",
+        alt: "Docshift web interface — tool tabs with the JPEG to PDF form open, showing file upload, output options and a Create PDF button",
       },
     ],
     links: {
@@ -114,15 +114,9 @@ export const projects: Project[] = [
       "Six interlinked pages — landing, join, services, sign-in, handyman sign-up and news — each with its own stylesheet and a clean, maintainable project structure.",
       "Complete user journey from sign-up to sign-in to service booking, passing the selected service between pages as a query parameter.",
       'Diagnosed and resolved "405 Method Not Allowed" errors caused by POST requests to static pages by reworking form handling.',
-      "19 commits with project documentation covering page structure, local setup and current status.",
-      "Planned backend: authentication for sign-up and sign-in, database storage for user accounts and bookings, booking confirmation and improved server-side form validation.",
+      "Wrote project documentation covering page structure, local setup with a Python HTTP server and form handling.",
     ],
-    screenshots: [
-      {
-        src: "/projects/handyapp.webp",
-        alt: "HandyApp cover illustration — connected service tiles",
-      },
-    ],
+    screenshots: [],
     links: {
       github: "https://github.com/SectorInc/HandyApp",
     },
@@ -148,47 +142,12 @@ export const projects: Project[] = [
       "JSON persistence saved after every change and reloaded at startup, with graceful handling of a missing data file.",
       "Duplicate detection on phone number and case-insensitive email, letting the user update the existing record, add anyway, or cancel.",
       "Multiple contacts can share the same name through case-insensitive search and numbered selection.",
-      "Confirmation prompt before deletion, with a README documenting features and design concepts.",
+      "Confirmation prompt before deletion.",
     ],
-    screenshots: [
-      {
-        src: "/projects/contacts.webp",
-        alt: "Contacts Book cover illustration — index cards and notebook",
-      },
-    ],
+    screenshots: [],
     links: {
       github: "https://github.com/SectorInc/Contact-book",
     },
-    featured: true,
-  },
-  {
-    slug: "sharepoint-registry-digitization",
-    title: "SharePoint Registry Digitization",
-    tagline: "Data Migration",
-    summary:
-      "Bulk data migration workflows that turned legacy paper logs and handwritten registers into queryable electronic records in SharePoint.",
-    role: "DMS support — data migration, metadata tagging and quality assurance",
-    cover: "/projects/registry.webp",
-    coverAlt: "Archive boxes and ledgers dissolving into scan lines — SharePoint Registry Digitization cover",
-    stack: ["SharePoint", "Data migration", "Metadata tagging", "QA checks"],
-    overview: [
-      "At ETA Zuma Mining & Industries, a large part of the institutional memory lived on paper: handwritten registers and departmental logs. This work turned those paper trails into structured, searchable SharePoint records.",
-      "It combined bulk migration workflows, consistent metadata tagging and quality-assurance checks — 77 historical handwritten registers digitized into indexed, queryable datasets that stay accurate against the physical registry manifests.",
-    ],
-    features: [
-      "Structured bulk data migration workflows converting legacy paper logs and handwritten registers into queryable electronic records in SharePoint.",
-      "Consistent metadata tagging and quality-assurance checks applied to every migrated record.",
-      "77 historical handwritten registers digitized into indexed, searchable records.",
-      "Continuous auditing of data entry to keep system records accurate against physical registry manifests.",
-      "Standardized naming conventions and categorization across multi-subsidiary records.",
-    ],
-    screenshots: [
-      {
-        src: "/projects/registry.webp",
-        alt: "SharePoint Registry Digitization cover — archive boxes turning digital",
-      },
-    ],
-    links: {},
     featured: true,
   },
 ];
@@ -265,11 +224,13 @@ export const experience: Experience[] = [
 export type SkillGroup = {
   group: string;
   items: string[];
+  core?: boolean;
 };
 
 export const skills: SkillGroup[] = [
   {
     group: "Backend",
+    core: true,
     items: [
       "Python",
       "FastAPI",
@@ -283,6 +244,7 @@ export const skills: SkillGroup[] = [
   },
   {
     group: "Databases",
+    core: true,
     items: [
       "Microsoft SQL Server",
       "Relational schema design",
@@ -294,6 +256,10 @@ export const skills: SkillGroup[] = [
   {
     group: "Web",
     items: ["HTML", "CSS", "JavaScript", "Responsive layout", "Form handling"],
+  },
+  {
+    group: "Tools",
+    items: ["Git", "GitHub", "Excel", "Microsoft 365", "SharePoint"],
   },
   {
     group: "Systems & Networking",
@@ -309,10 +275,6 @@ export const skills: SkillGroup[] = [
   {
     group: "Security & Access",
     items: ["User access control", "Permission management (SharePoint, Active Directory)"],
-  },
-  {
-    group: "Tools",
-    items: ["Git", "GitHub", "Excel", "Microsoft 365", "SharePoint"],
   },
 ];
 
