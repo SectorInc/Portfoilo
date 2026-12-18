@@ -17,8 +17,8 @@ export const profile = {
   email: "chinedusomto8@gmail.com",
   github: "https://github.com/SectorInc",
   resumeUrl: "/files/Somto_Chinedu_Resume.pdf",
-  photo: "/photo.webp",
-  photoAlt: "Somto Emmanuel Chinedu leaning against a red car under a tree",
+  photo: "/photo-bw.webp",
+  photoAlt: "Black-and-white photo of Somto Emmanuel Chinedu in a cap, seen from behind beside a car under a tree and streetlight",
   // Set a Cal.com / Calendly link here to show a "Book a call" button next to "Send a mail".
   bookingUrl: null as string | null,
   bio: [
@@ -56,8 +56,8 @@ export const projects: Project[] = [
     summary:
       "An all-in-one document toolkit: convert images to PDF, PDF to Word and Word to PDF, compress PDFs and merge up to 20 PDFs in one place.",
     role: "Solo developer — backend API, frontend, automated tests and deployment",
-    cover: "/projects/docshift.webp",
-    coverAlt: "Floating sheets of paper curling into a scroll — Docshift cover illustration",
+    cover: "/projects/docshift-app.webp",
+    coverAlt: "Docshift web interface — tool tabs with the JPEG to PDF form open, showing file upload, output options and a Create PDF button",
     stack: [
       "Python",
       "FastAPI",
@@ -83,12 +83,7 @@ export const projects: Project[] = [
       "Conversion logic is separated from web routes, and automated pytest API tests cover limits, merging, validation and rate limiting.",
       "Containerized with Docker and deployed on Render, with limits configurable through environment variables.",
     ],
-    screenshots: [
-      {
-        src: "/projects/docshift-app.webp",
-        alt: "Docshift web interface — tool tabs with the JPEG to PDF form open, showing file upload, output options and a Create PDF button",
-      },
-    ],
+    screenshots: [],
     links: {
       live: "https://docshift-ztn8.onrender.com/",
       github: "https://github.com/SectorInc/docshift",

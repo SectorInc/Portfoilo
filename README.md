@@ -58,13 +58,12 @@ Built with **Next.js (App Router) · TypeScript · Tailwind CSS v4 · Framer Mot
 ├── public/
 │   ├── files/Somto_Chinedu_Resume.pdf   # Resume served by "Download resume"
 │   ├── projects/
-│   │   ├── docshift.webp           # Cover: Docshift
-│   │   ├── docshift-app.webp       # Real screenshot: Docshift UI
+│   │   ├── docshift-app.webp       # Cover: Docshift (real UI screenshot)
 │   │   ├── handyapp.webp           # Cover: HandyApp
 │   │   └── contacts.webp           # Cover: Contacts Book
 │   ├── footer.webp                 # Footer backdrop (night amber skyline)
 │   ├── og.png                      # 1200×630 Open Graph / Twitter image
-│   └── photo.webp                  # Portrait avatar (real photo)
+│   └── photo-bw.webp               # Hero avatar (black-and-white photo)
 ├── next.config.ts
 ├── postcss.config.mjs
 ├── tsconfig.json
@@ -89,7 +88,7 @@ Everything — profile, bio, projects, experience, skills, education — is in [
 | Item | Where | Status / action |
 | --- | --- | --- |
 | Site URL | `SITE_URL` in `data/portfolio.ts` | Set to `https://somto-chinedu.vercel.app` — update again if you add a custom domain. |
-| Project screenshots | `screenshots` arrays in `data/portfolio.ts` | Docshift has a real UI screenshot (`docshift-app.webp`). HandyApp and Contacts Book have none — add screenshots when available; the section hides itself when empty. |
+| Project screenshots | `screenshots` arrays in `data/portfolio.ts` | Docshift uses its real UI screenshot as its cover. HandyApp and Contacts Book have none — add screenshots when available; the section hides itself when empty. |
 | Project links | `projects[].links` | Docshift has live + GitHub; HandyApp and Contacts Book have GitHub. Add a live demo URL if one exists. |
 | Booking link | `profile.bookingUrl` | `null` → "Book a call" is hidden. Set a URL (e.g. Cal.com / Calendly) to show it. |
 | Arribamax details | `experience[0]` in `data/portfolio.ts` and `public/files/Somto_Chinedu_Resume.pdf` | Location is omitted and bullets are generic (regression testing, test cases, defect tracking). Add tools (Jira, Postman, etc.), metrics and location when available. |
